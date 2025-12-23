@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+	--app-bg: #020617;
+	--text-primary: #f8fafc;
+	--text-muted: rgba(248, 250, 252, 0.6);
+	--panel-bg: rgba(15, 23, 42, 0.8);
+	--panel-bg-soft: rgba(15, 23, 42, 0.65);
+	--panel-border: rgba(255, 255, 255, 0.08);
+	--panel-shadow: 0 30px 80px rgba(2, 6, 23, 0.45);
+}
+
+:root[data-theme="light"] {
+	--app-bg: #f8fafc;
+	--text-primary: #0f172a;
+	--text-muted: rgba(15, 23, 42, 0.65);
+	--panel-bg: rgba(255, 255, 255, 0.95);
+	--panel-bg-soft: rgba(255, 255, 255, 0.9);
+	--panel-border: rgba(15, 23, 42, 0.08);
+	--panel-shadow: 0 25px 60px rgba(15, 23, 42, 0.12);
+}
+
+body {
+	background: var(--app-bg);
+	color: var(--text-primary);
+	transition: background 0.4s ease, color 0.4s ease;
+}
+
+.panel {
+	background: var(--panel-bg);
+	border: 1px solid var(--panel-border);
+	box-shadow: var(--panel-shadow);
+}
+
+.panel-soft {
+	background: var(--panel-bg-soft);
+	border: 1px solid var(--panel-border);
+	box-shadow: var(--panel-shadow);
+}
+
+.text-muted {
+	color: var(--text-muted);
+}
